@@ -34,7 +34,7 @@
 | Input (Raw Photo) | Output (Clean Scan) |
 |:-:|:-:|
 | Tilted, noisy, shadowed | Flat, sharp, black & white |
-| ![input](https://placehold.co/300x200/e8e8e8/555555?text=Raw+Photo) | ![output](https://placehold.co/300x200/ffffff/000000?text=Clean+Scan) |
+| ![input](raw.png) | ![output](scanned.png) |
 
 > *Replace the placeholder images above with actual screenshots after running the app*
 
